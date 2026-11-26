@@ -1,0 +1,9 @@
+Nov 26 09:33:25 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 26 09:33:25 kali sshd[3430]: Server listening on 0.0.0.0 port 22.
+Nov 26 09:33:25 kali sshd[3430]: Server listening on :: port 22.
+Nov 26 09:33:25 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 26 09:34:34 kali sshd-session[3896]: Invalid user fakeuser from 127.0.0.1 port 34640
+Nov 26 09:34:44 kali sshd-session[3896]: pam_unix(sshd:auth): check pass; user unknown
+Nov 26 09:34:44 kali sshd-session[3896]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 26 09:34:47 kali sshd-session[3896]: Failed password for invalid user fakeuser from 127.0.0.1 port 34640 ssh2
+Nov 26 09:34:47 kali sshd-session[3896]: Connection closed by invalid user fakeuser 127.0.0.1 port 34640 [preauth]
