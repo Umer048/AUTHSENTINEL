@@ -6,11 +6,15 @@
 </p>
 
 <p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
-  ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-lightgrey)
-  ![Security](https://img.shields.io/badge/Focus-Defensive%20Security-red)
-  ![Tests](https://img.shields.io/badge/Tests-7%20Passing-success)
-  ![License](https://img.shields.io/badge/License-MIT-green)
+  <img src="assets/authsentinel-banner.png"
+       alt="AUTHSENTINEL Cybersecurity Project Banner"
+       width="100%">
+</p>
+
+<h1 align="center">AUTHSENTINEL</h1>
+
+<p align="center">
+  Linux Authentication Log Analyzer & Threat Detection System
 </p>
 
 ---
