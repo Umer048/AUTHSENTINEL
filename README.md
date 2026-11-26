@@ -2,19 +2,18 @@
 ### Linux Authentication Log Analyzer & Threat Detection System
 
 <p align="center">
-  **A Python-Based Defensive Cybersecurity Tool for SSH Authentication Monitoring**
+  <strong>A Python-Based Defensive Cybersecurity Tool for SSH Authentication Monitoring</strong>
 </p>
 
 <p align="center">
-  <img src="assets/authsentinel-banner.png"
-       alt="AUTHSENTINEL Cybersecurity Project Banner"
-       width="100%">
+  <img src="assets/authsentinel-banner.jpg" alt="AUTHSENTINEL Cybersecurity Project Banner" width="100%">
 </p>
 
-<h1 align="center">AUTHSENTINEL</h1>
-
 <p align="center">
-  Linux Authentication Log Analyzer & Threat Detection System
+  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-lightgrey" alt="Platform">
+  <img src="https://img.shields.io/badge/Focus-Defensive%20Security-red" alt="Defensive Security">
+  <img src="https://img.shields.io/badge/Tests-7%20Passing-success" alt="Tests">
 </p>
 
 ---
@@ -35,8 +34,24 @@ The tool generates structured security reports to support basic authentication m
 - 🔐 **Login Sequence Correlation** — Identifies successful logins following repeated failures.
 - ⚠️ **Threat Classification** — Assigns LOW, MEDIUM, and HIGH severity levels.
 - 📄 **Security Reporting** — Generates readable authentication security reports.
-- 🆔 **Incident Identification** — Creates unique incident IDs and timestamps.
-- 🧪 **Automated Testing** — Includes unit tests for detection logic.
+- 🆔 **Incident Identification** — Creates unique incident IDs and report timestamps.
+- 🧪 **Automated Testing** — Includes seven unit tests for detection logic.
+
+## 🏗️ System Architecture
+
+The following diagram illustrates the AUTHSENTINEL processing pipeline, from authentication log input to security report generation.
+
+<p align="center">
+  <img src="assets/architecture.jpg" alt="AUTHSENTINEL System Architecture" width="100%">
+</p>
+
+## 🚨 Threat Detection Workflow
+
+AUTHSENTINEL analyzes authentication events and applies configurable detection rules to identify suspicious login patterns.
+
+<p align="center">
+  <img src="assets/detection-workflow.jpg" alt="AUTHSENTINEL Threat Detection Workflow" width="100%">
+</p>
 
 ## 🧰 Technologies Used
 
@@ -45,7 +60,8 @@ The tool generates structured security reports to support basic authentication m
 | Python 3 | Core programming language |
 | Linux / Kali Linux | Authentication log source and testing |
 | Regular Expressions | Log parsing |
-| IP Address Validation | IP verification |
+| `ipaddress` | IP address validation |
+| `datetime` | Timestamp processing and correlation |
 | Python `unittest` | Automated testing |
 | Git & GitHub | Version control and project hosting |
 | Windows PowerShell | Development environment |
@@ -55,6 +71,13 @@ The tool generates structured security reports to support basic authentication m
 ```text
 AUTHSENTINEL/
 │
+├── assets/
+│   ├── authsentinel-banner.jpg
+│   ├── architecture.jpg
+│   ├── detection-workflow.jpg
+│   ├── terminal-report.jpg
+│   └── unit-tests.jpg
+│
 ├── data/
 │   └── sample_logs/
 │       ├── auth.log
@@ -62,7 +85,6 @@ AUTHSENTINEL/
 │       └── username_test.log
 │
 ├── docs/
-│
 ├── reports/
 │
 ├── src/
@@ -119,9 +141,9 @@ The generated security report is saved in:
 reports/authsentinel_report.txt
 ```
 
-## 🧪 Run Automated Tests
+## 🧪 Automated Testing
 
-Execute the test suite:
+Run the automated test suite:
 
 ```bash
 python -m unittest discover -s tests -v
@@ -137,6 +159,18 @@ The project includes seven automated tests covering:
 - Username mismatch handling
 - Correlation time-window validation
 
+<p align="center">
+  <img src="assets/unit-tests.jpg" alt="AUTHSENTINEL Automated Unit Tests" width="100%">
+</p>
+
+## 💻 Sample Execution
+
+The following image illustrates a controlled local authentication-log analysis run.
+
+<p align="center">
+  <img src="assets/terminal-report.jpg" alt="AUTHSENTINEL Terminal Security Report" width="100%">
+</p>
+
 ## 🚨 Detection Logic
 
 AUTHSENTINEL uses configurable thresholds to classify suspicious authentication activity.
@@ -148,20 +182,22 @@ AUTHSENTINEL uses configurable thresholds to classify suspicious authentication 
 | 🔴 HIGH | At least 5 failed attempts within 60 seconds |
 | ⚠️ Suspicious Sequence | At least 3 failed attempts followed by a successful login for the same username and IP within 10 minutes |
 
-**Note:** These thresholds are educational detection rules, not universal security standards.
+**Note:** These are educational detection thresholds, not universal security standards.
 
-## 📊 Sample Report
+## 📊 Sample Security Report
 
 ```text
 AUTHSENTINEL SECURITY REPORT
 
 Incident Report ID: <unique-incident-id>
 Analyzed Log File: data/sample_logs/kali_auth.log
+Detection Window: 60 seconds
 
 [1] FAILED LOGIN ANALYSIS
 
 IP Address: 127.0.0.1
 Total Failed Attempts: 1
+Attempts in 60 Seconds: 1
 Threat Severity: LOW
 Detection Reason: Low number of failed login attempts
 
@@ -207,8 +243,10 @@ This project was developed to gain practical experience in:
 
 GitHub: [@Umer048](https://github.com/Umer048)
 
+**Repository:** [AUTHSENTINEL](https://github.com/Umer048/AUTHSENTINEL)
+
 ---
 
 <p align="center">
-  **AUTHSENTINEL — Monitor. Detect. Investigate.**
+  <strong>🛡️ AUTHSENTINEL — Monitor. Detect. Investigate.</strong>
 </p>
