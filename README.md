@@ -198,7 +198,7 @@ AUTHSENTINEL includes seven automated unit tests covering its threat detection a
 
 ## 💻 Sample Execution
 
-![AUTHSENTINEL Terminal Report](./terminal-report.jpg)
+![AUTHSENTINEL Terminal Report](./terminal-report.png)
 
 ### Example Report
 
