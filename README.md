@@ -262,7 +262,7 @@ Potential future enhancements include:
 
 ## 👨‍💻 Author
 
-**Umer**
+**Muqadads Fatima**
 
 Computer Science Student | Aspiring Cybersecurity Professional
 
